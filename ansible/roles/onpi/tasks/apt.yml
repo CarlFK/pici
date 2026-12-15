@@ -34,6 +34,7 @@
       - rsync
       - atftpd
       - atftp
+      - tftp-hpa
       - nmap
       - tree
       - ack
@@ -56,6 +57,7 @@
       - libjpeg-dev
       - build-essential
       - lm-sensors
+      - fastfetch
       - micropython-mpremote
     install_recommends: yes
   tags:
