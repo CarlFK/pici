@@ -1,5 +1,12 @@
-uploaded.<br>
+uploaded{% if file_name %} as Uploads/{{ file_name }}{% endif %}.<br>
 pino={{pino}}<br>
+{% if output %}
+<br>
+<b>Load onto the FPGA:</b>
+<pre>{{ output }}</pre>
+{% endif %}
+<br>
+<a href="/fpgas/pi{{pino}}.html">Back to pi{{pino}}</a>
 <br>
 <br>
 Make me better: <br>
